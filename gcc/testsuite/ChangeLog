@@ -1,3 +1,282 @@
+2026-11-11  David Faust  <david.faust@oss.qualcomm.com>
+
+	Backported from master:
+	2026-11-10  David Faust  <david.faust@oss.qualcomm.com>
+
+	PR target/128440
+	* gcc.target/bpf/memmove-5.c: New test.
+	* gcc.target/bpf/memmove-6.c: New test.
+	* gcc.target/bpf/memmove-7.c: New test.
+
+2026-11-10  Torbjörn SVENSSON  <torbjorn.svensson@foss.st.com>
+
+	Backported from master:
+	2026-11-10  Torbjörn SVENSSON  <torbjorn.svensson@foss.st.com>
+
+	PR testsuite/124262
+	* gcc.dg/fold-round-1.c: Require c99_runtime.
+
+2026-11-09  Martin Jambor  <mjambor@suse.cz>
+
+	Backported from master:
+	2026-10-26  Martin Jambor  <mjambor@suse.cz>
+
+	PR ipa/127967
+	* gcc.dg/ipa/pr127967.c: New test.
+
+2026-11-08  Uros Bizjak  <ubizjak@gmail.com>
+
+	Backported from master:
+	2026-11-03  Uros Bizjak  <ubizjak@gmail.com>
+
+	PR target/128409
+	* gcc.target/i386/pr128409-1.c: New test.
+	* gcc.target/i386/pr128409-2.c: Ditto.
+
+2026-11-08  Uros Bizjak  <ubizjak@gmail.com>
+
+	Backported from master:
+	2026-11-03  Uros Bizjak  <ubizjak@gmail.com>
+
+	PR target/128373
+	* gcc.target/i386/pr128373-1.c: New test.
+	* gcc.target/i386/pr128373-2.c: Ditto.
+
+2026-11-08  Uros Bizjak  <ubizjak@gmail.com>
+
+	Backported from master:
+	2026-11-02  Uros Bizjak  <ubizjak@gmail.com>
+
+	PR target/128360
+	* gcc.target/i386/pr128360-1.c: New test.
+	* gcc.target/i386/pr128360-2.c: Ditto.
+	* gcc.target/i386/pr128360-3.c: Ditto.
+
+2026-11-08  Uros Bizjak  <ubizjak@gmail.com>
+
+	Backported from master:
+	2026-11-02  Uros Bizjak  <ubizjak@gmail.com>
+
+	* gcc.target/i386/pconfig-1.c (PCONFIG_KEY_PROGRAM):
+	Change to 0x00.
+
+2026-11-08  Uros Bizjak  <ubizjak@gmail.com>
+
+	Backported from master:
+	2026-11-02  Uros Bizjak  <ubizjak@gmail.com>
+
+	PR target/128283
+	* gcc.target/i386/pr128283-1.c: New test.
+	* gcc.target/i386/pr128283-2.c: Ditto.
+
+2026-11-08  Andrea Boido  <andrea.boido@vector.com>
+
+	* gnat.dg/membership_real1.adb: New test.
+
+2026-11-08  Gaius Mulley  <gaiusmod2@gmail.com>
+
+	Backported from master:
+	2026-06-03  Gaius Mulley  <gaiusmod2@gmail.com>
+
+	PR modula2/125512
+	* gm2.dg/spell/iso/fail/badmodule.mod: New test.
+	* gm2.dg/spell/iso/fail/badrecord.mod: New test.
+	* gm2.dg/spell/iso/fail/color.def: New test.
+
+2026-11-08  Gaius Mulley  <gaiusmod2@gmail.com>
+
+	Backported from master:
+	2026-05-05  Gaius Mulley  <gaiusmod2@gmail.com>
+
+	PR modula2/120189
+	* gm2/examples/cppcallingm2/run/pass/README: New test.
+	* gm2/examples/cppcallingm2/run/pass/a.def: New test.
+	* gm2/examples/cppcallingm2/run/pass/a.mod: New test.
+	* gm2/examples/cppcallingm2/run/pass/b.def: New test.
+	* gm2/examples/cppcallingm2/run/pass/b.mod: New test.
+	* gm2/examples/cppcallingm2/run/pass/c.def: New test.
+	* gm2/examples/cppcallingm2/run/pass/c.mod: New test.
+	* gm2/examples/cppcallingm2/run/pass/test.cc: New test.
+
+2026-11-07  Kewen Lin  <linkewen@hygon.cn>
+
+	Backported from master:
+	2026-10-23  Kewen Lin  <linkewen@hygon.cn>
+		    Zhizheng Yang  <yangzhizheng@hygon.cn>
+		    Yushuai Xing  <xingyushuai@hygon.cn>
+
+	* gcc.target/i386/vectorize-hvml-1.c: New test.
+	* gcc.target/i386/vectorize-hvml-2.c: Likewise.
+	* gcc.target/i386/vectorize-hvml-3.c: Likewise.
+
+2026-11-06  Richard Biener  <rguenther@suse.de>
+
+	Backported from master:
+	2026-10-21  Richard Biener  <rguenther@suse.de>
+
+	PR tree-optimization/128069
+	* gcc.dg/vect/bb-slp-pr128069.c: New testcase.
+
+2026-11-06  Richard Biener  <rguenther@suse.de>
+
+	Backported from master:
+	2026-10-21  Richard Biener  <rguenther@suse.de>
+
+	PR tree-optimization/128054
+	* gcc.dg/torture/pr128054.c: New testcase.
+
+2026-11-06  Richard Biener  <rguenther@suse.de>
+
+	Backported from master:
+	2026-10-21  Richard Biener  <rguenther@suse.de>
+
+	PR tree-optimization/128051
+	* gcc.dg/torture/pr128051.c: New testcase.
+
+2026-11-06  Richard Biener  <rguenther@suse.de>
+
+	Backported from master:
+	2026-10-20  Richard Biener  <rguenther@suse.de>
+
+	PR tree-optimization/128008
+	* gcc.dg/torture/pr128008.c: New testcase.
+
+2026-11-06  Richard Biener  <rguenther@suse.de>
+
+	Backported from master:
+	2026-10-20  Richard Biener  <rguenther@suse.de>
+
+	PR tree-optimization/127978
+	* gcc.dg/vect/vect-simd-21.c: New testcase.
+
+2026-11-06  Richard Biener  <rguenther@suse.de>
+
+	Backported from master:
+	2026-10-21  Richard Biener  <rguenther@suse.de>
+
+	PR tree-optimization/127975
+	* gcc.dg/vect/vect-simd-22.c: New testcase.
+
+2026-11-06  Richard Biener  <rguenther@suse.de>
+
+	Backported from master:
+	2026-10-19  Richard Biener  <rguenther@suse.de>
+
+	PR tree-optimization/127966
+	* gcc.dg/torture/pr127966.c: New testcase.
+
+2026-11-06  Richard Biener  <rguenther@suse.de>
+
+	Backported from master:
+	2026-11-03  Richard Biener  <rguenther@suse.de>
+
+	PR tree-optimization/127924
+	* gcc.target/i386/vect-simd-clone-avx512-4.c: New test.
+
+2026-11-06  Richard Biener  <rguenther@suse.de>
+
+	Backported from master:
+	2026-10-20  Richard Biener  <rguenther@suse.de>
+
+	PR lto/127922
+	* gcc.dg/lto/bitint-lto-1_0.c: New testcase.
+
+2026-11-06  Richard Biener  <rguenther@suse.de>
+
+	Backported from master:
+	2026-10-14  Richard Biener  <rguenther@suse.de>
+
+	PR tree-optimization/127877
+	* gcc.dg/vect/vect-pr127877.c: New testcase.
+
+2026-11-06  Torbjörn SVENSSON  <torbjorn.svensson@foss.st.com>
+
+	Backported from master:
+	2026-10-19  Torbjörn SVENSSON  <torbjorn.svensson@foss.st.com>
+
+	PR tree-optimization/127876
+	* gcc.dg/vect/vect-pr127876-1.c: Add -fno-associative-math.
+
+2026-11-06  Richard Biener  <rguenther@suse.de>
+
+	Backported from master:
+	2026-10-14  Richard Biener  <rguenther@suse.de>
+
+	PR tree-optimization/127876
+	* gcc.dg/vect/vect-pr127876-1.c: New testcase.
+	* gcc.dg/vect/vect-pr127876-2.c: Likewise.
+
+2026-11-06  Torbjörn SVENSSON  <torbjorn.svensson@foss.st.com>
+
+	Backported from master:
+	2026-11-06  Torbjörn SVENSSON  <torbjorn.svensson@foss.st.com>
+
+	PR middle-end/127848
+	* gcc.dg/pr127848-4.c: Check for a tail call to baz instead of qux.
+	* gcc.dg/pr127848-5.c: Likewise.
+
+2026-11-05  David Faust  <david.faust@oss.qualcomm.com>
+
+	Backported from master:
+	2026-11-05  David Faust  <david.faust@oss.qualcomm.com>
+
+	PR target/128440
+	* gcc.target/bpf/memmove-3.c: New.
+	* gcc.target/bpf/memmove-4.c: New.
+
+2026-11-04  Siddhesh Poyarekar  <siddhesh@gotplt.org>
+
+	Backported from master:
+	2026-10-19  Siddhesh Poyarekar  <siddhesh@gotplt.org>
+
+	PR tree-optimization/127899
+	* gcc.dg/builtin-dynamic-object-size-pr127899-1.c: New test.
+	* gcc.dg/builtin-dynamic-object-size-pr127899-2.c: Likewise.
+	* gcc.dg/builtin-dynamic-object-size-pr127899-3.c: Likewise.
+
+2026-11-03  Eric Botcazou  <ebotcazou@adacore.com>
+
+	PR tree-optimization/127475
+	* gnat.dg/specs/vect1.ads: New test.
+
+2026-11-03  Richard Biener  <rguenther@suse.de>
+
+	PR tree-optimization/127475
+	* gcc.dg/vect/vect-pr127475.c: New testcase.
+
+2026-11-03  Hongyu Wang  <hongyu.wang@intel.com>
+
+	PR target/128388
+	* gcc.target/i386/pr128388.c: New test.
+
+2026-11-01  Uros Bizjak  <ubizjak@gmail.com>
+
+	Backported from master:
+	2026-10-30  Uros Bizjak  <ubizjak@gmail.com>
+
+	PR target/128310
+	* gcc.target/i386/pr128310.c: New test.
+
+2026-11-01  Uros Bizjak  <ubizjak@gmail.com>
+
+	Backported from master:
+	2026-10-30  Uros Bizjak  <ubizjak@gmail.com>
+
+	PR target/128270
+	* gcc.target/i386/pr128270-1.c: New test.
+	* gcc.target/i386/pr128270-2.c: Ditto.
+	* gcc.target/i386/pr128270-3.c: Ditto.
+	* gcc.target/i386/pr128270-4.c: Ditto.
+
+2026-11-01  Uros Bizjak  <ubizjak@gmail.com>
+
+	Backported from master:
+	2026-10-29  Uros Bizjak  <ubizjak@gmail.com>
+
+	PR target/128271
+	* gcc.target/i386/pr128271-1.c: New test.
+	* gcc.target/i386/pr128271-2.c: Ditto.
+
 2026-10-29  Jakub Jelinek  <jakub@redhat.com>
 
 	Backported from master:
