@@ -1,3 +1,126 @@
+2026-12-17  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	Backported from master:
+	2026-12-08  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	PR middle-end/129570
+	* gcc.dg/tree-prof/comp-goto-2.c: New test.
+	* gcc.dg/tree-prof/comp-goto-3.c: New test.
+
+2026-12-17  Stefan Schulze Frielinghaus  <stefansf@gcc.gnu.org>
+
+	Backported from master:
+	2026-10-16  Stefan Schulze Frielinghaus  <stefansf@gcc.gnu.org>
+
+	PR middle-end/114432
+	* gcc.target/s390/pr114432-1.c: New test.
+
+2026-12-17  Daniel Fellows  <daniel.fellows@arm.com>
+
+	Backported from master:
+	2026-12-17  Daniel Fellows  <daniel.fellows@arm.com>
+
+	* gcc.dg/vect/vect-simd-21.c: Add -w.
+
+2026-12-17  liuhongt  <hongtao.liu@intel.com>
+
+	Backported from master:
+	2026-12-17  liuhongt  <hongtao.liu@intel.com>
+
+	PR tree-optimization/129557
+	* gcc.dg/vect/pr129557.c: New test.
+	* gcc.target/i386/pr129557.c: New test.
+
+2026-12-15  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	Backported from master:
+	2026-10-16  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	PR tree-optimization/127916
+	* gcc.dg/torture/pr127916.c: New test.
+
+2026-12-15  Eric Botcazou  <ebotcazou@adacore.com>
+
+	* gcc.dg/sso-25.c: New test.
+	* gcc.dg/sso-26.c: Likewise.
+
+2026-12-14  Eric Botcazou  <ebotcazou@adacore.com>
+
+	* gcc.dg/sso-24.c: New test.
+
+2026-12-14  Uros Bizjak  <ubizjak@gmail.com>
+
+	Backported from master:
+	2026-12-11  Uros Bizjak  <ubizjak@gmail.com>
+
+	PR rtl-optimization/129422
+	* gcc.target/i386/pr129422.c: New test.
+
+2026-12-14  Uros Bizjak  <ubizjak@gmail.com>
+
+	Backported from master:
+	2026-11-11  Uros Bizjak  <ubizjak@gmail.com>
+
+	PR target/128625
+	* gcc.target/i386/pr128625.c: New test.
+
+2026-12-14  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	Backported from master:
+	2026-11-10  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	* gcc.dg/tree-ssa/reassoc-55.c: New test.
+	* gcc.dg/tree-ssa/ssa-ifcombine-nan-3.c: New test.
+
+2026-12-14  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	Backported from master:
+	2026-10-19  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	PR tree-optimization/128605
+	* gcc.dg/torture/niter-bitcount-1.c: New test.
+
+2026-12-14  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	Backported from master:
+	2026-08-23  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	PR rtl-optimization/126501
+	PR rtl-optimization/126747
+	* gcc.c-torture/execute/pr126501.c: New test.
+	* gcc.c-torture/execute/pr126747.c: New test.
+
+2026-12-14  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	Backported from master:
+	2026-07-13  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	PR target/124146
+	* g++.target/aarch64/pr124146.C: New test.
+
+2026-12-14  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	Backported from master:
+	2026-07-07  Kyrylo Tkachov  <ktkachov@nvidia.com>
+
+	PR target/124146
+	* gcc.target/aarch64/pr124146.c: New test.
+	* gcc.target/aarch64/pr124146-2.c: New test.
+	* gcc.target/aarch64/pr124146-3.c: New test.
+	* gcc.target/aarch64/pr124146-4.c: New test.
+
+2026-12-14  Eric Botcazou  <ebotcazou@adacore.com>
+
+	* gnat.dg/specs/class_wide2.ads: New test.
+
+2026-12-14  Lili Cui  <lili.cui@intel.com>
+
+	Backported from master:
+	2026-12-04  Lili Cui  <lili.cui@intel.com>
+
+	PR target/129156
+	* gcc.target/i386/pr129156.c: New test.
+
 2026-12-13  Keith Packard  <keithp@keithp.com>
 
 	Backported from master:
