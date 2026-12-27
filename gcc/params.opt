@@ -131,7 +131,7 @@ Common Joined UInteger Var(param_case_values_threshold) Param Optimization
 The smallest number of different values for which it is best to use a jump-table instead of a tree of conditional branches.  If 0, use the default for the machine.
 
 -param=comdat-sharing-probability=
-Common Joined UInteger Var(param_comdat_sharing_probability) Init(24) Param Optimization
+Common Joined UInteger Var(param_comdat_sharing_probability) Init(22) Param Optimization
 Probability that COMDAT function is shared with a different compilation unit.
 
 -param=cxx-max-namespaces-for-diagnostic-help=
@@ -139,11 +139,11 @@ Common Joined UInteger Var(param_cxx_max_namespaces_for_diagnostic_help) Init(10
 Maximum number of namespaces to search for alternatives when name lookup fails.
 
 -param=dse-max-alias-queries-per-store=
-Common Joined UInteger Var(param_dse_max_alias_queries_per_store) Init(292) Param Optimization
+Common Joined UInteger Var(param_dse_max_alias_queries_per_store) Init(314) Param Optimization
 Maximum number of queries into the alias oracle per store.
 
 -param=dse-max-object-size=
-Common Joined UInteger Var(param_dse_max_object_size) Init(736) Param Optimization
+Common Joined UInteger Var(param_dse_max_object_size) Init(640) Param Optimization
 Maximum size (in bytes) of objects tracked bytewise by dead store elimination.
 
 -param=early-inlining-insns=
@@ -159,7 +159,7 @@ Common Joined UInteger Var(param_file_cache_lines) Init(0) Param
 Maximum number of lines to index into file cache. When 0 this is automatically sized.
 
 -param=fsm-scale-path-stmts=
-Common Joined UInteger Var(param_fsm_scale_path_stmts) Init(3) IntegerRange(1, 10) Param Optimization
+Common Joined UInteger Var(param_fsm_scale_path_stmts) Init(2) IntegerRange(1, 10) Param Optimization
 Scale factor to apply to the number of statements in a threading path crossing a loop back edge when comparing to max-jump-thread-duplication-stmts.
 
 -param=fully-pipelined-fma=
@@ -170,11 +170,11 @@ part and addition part, assuming FMUL and FMA use the same units that can
 also do FADD.
 
 -param=gcse-after-reload-critical-fraction=
-Common Joined UInteger Var(param_gcse_after_reload_critical_fraction) Init(11) Param Optimization
+Common Joined UInteger Var(param_gcse_after_reload_critical_fraction) Init(10) Param Optimization
 The threshold ratio of critical edges execution count that permit performing redundancy elimination after reload.
 
 -param=gcse-after-reload-partial-fraction=
-Common Joined UInteger Var(param_gcse_after_reload_partial_fraction) Init(4) Param Optimization
+Common Joined UInteger Var(param_gcse_after_reload_partial_fraction) Init(3) Param Optimization
 The threshold ratio for performing partial redundancy elimination after reload.
 
 -param=gcse-cost-distance-ratio=
@@ -186,11 +186,11 @@ Common Joined UInteger Var(param_gcse_unrestricted_cost) Init(2) Param Optimizat
 Cost at which GCSE optimizations does not constrain the distance an expression can travel.
 
 -param=ggc-min-expand=
-Common Joined UInteger Var(param_ggc_min_expand) Init(31) Param
+Common Joined UInteger Var(param_ggc_min_expand) Init(30) Param
 Minimum heap expansion to trigger garbage collection, as a percentage of the total size of the heap.
 
 -param=ggc-min-heapsize=
-Common Joined UInteger Var(param_ggc_min_heapsize) Init(5120) Param
+Common Joined UInteger Var(param_ggc_min_heapsize) Init(4096) Param
 Minimum heap size before we start collecting garbage, in kilobytes.
 
 -param=gimple-fe-computed-hot-bb-threshold=
@@ -234,7 +234,7 @@ Common Joined UInteger Var(param_hot_bb_frequency_fraction) Init(1058) Param
 The denominator n of fraction 1/n of the execution frequency of the entry block of a function that a basic block of this function needs to at least have in order to be considered hot.
 
 -param=inline-heuristics-hint-percent=
-Common Joined UInteger Var(param_inline_heuristics_hint_percent) Init(264) Optimization IntegerRange(100, 1000000) Param
+Common Joined UInteger Var(param_inline_heuristics_hint_percent) Init(245) Optimization IntegerRange(100, 1000000) Param
 The scale (as a percentage) applied to inline-insns-single and auto limits when heuristics hints that inlining is very profitable.
 
 -param=inline-min-speedup=
@@ -242,11 +242,11 @@ Common Joined UInteger Var(param_inline_min_speedup) Init(29) Optimization Integ
 The minimal estimated speedup allowing inliner to ignore inline-insns-single and inline-insns-auto.
 
 -param=inline-unit-growth=
-Common Joined UInteger Var(param_inline_unit_growth) Init(55) Optimization Param
+Common Joined UInteger Var(param_inline_unit_growth) Init(53) Optimization Param
 How much can given compilation unit grow because of the inlining (as a percentage).
 
 -param=integer-share-limit=
-Common Joined UInteger Var(param_integer_share_limit) Init(258) IntegerRange(2, 65536) Param
+Common Joined UInteger Var(param_integer_share_limit) Init(256) IntegerRange(2, 65536) Param
 The upper bound for sharing integer constants.
 
 -param=ipa-cp-eval-threshold=
@@ -254,7 +254,7 @@ Common Joined UInteger Var(param_ipa_cp_eval_threshold) Init(500) Param Optimiza
 Threshold ipa-cp opportunity evaluation that is still considered beneficial to clone.
 
 -param=ipa-cp-loop-hint-bonus=
-Common Joined UInteger Var(param_ipa_cp_loop_hint_bonus) Init(69) Param Optimization
+Common Joined UInteger Var(param_ipa_cp_loop_hint_bonus) Init(68) Param Optimization
 Compile-time bonus IPA-CP assigns to candidates which make loop bounds or strides known.
 
 -param=ipa-cp-max-recursive-depth=
@@ -262,7 +262,7 @@ Common Joined UInteger Var(param_ipa_cp_max_recursive_depth) Init(10) Param Opti
 Maximum depth of recursive cloning for self-recursive function.
 
 -param=ipa-cp-min-recursive-probability=
-Common Joined UInteger Var(param_ipa_cp_min_recursive_probability) Init(3) Param Optimization
+Common Joined UInteger Var(param_ipa_cp_min_recursive_probability) Init(2) Param Optimization
 Recursive cloning only when the probability of call being executed exceeds the parameter.
 
 -param=ipa-cp-recursive-freq-factor=
@@ -282,7 +282,7 @@ Common Joined UInteger Var(param_ipa_cp_sweeps) Init(4) IntegerRange(1, 100) Par
 The number of times the interprocedural constant propagation traverses all functions to make cloning decisions.
 
 -param=ipa-cp-unit-growth=
-Common Joined UInteger Var(param_ipa_cp_unit_growth) Init(16) Param Optimization
+Common Joined UInteger Var(param_ipa_cp_unit_growth) Init(15) Param Optimization
 How much can given compilation unit grow because of the interprocedural constant propagation (as a percentage).
 
 -param=ipa-cp-large-unit-insns=
@@ -298,7 +298,7 @@ Common Joined UInteger Var(param_ipa_jump_function_lookups) Init(11) Param Optim
 Maximum number of statements visited during jump function offset discovery.
 
 -param=ipa-max-aa-steps=
-Common Joined UInteger Var(param_ipa_max_aa_steps) Init(29730) Param Optimization
+Common Joined UInteger Var(param_ipa_max_aa_steps) Init(29500) Param Optimization
 Maximum number of statements that are visited by IPA formal parameter analysis based on alias analysis in any given function.
 
 -param=ipa-max-agg-items=
@@ -322,7 +322,7 @@ Common Joined UInteger Var(param_ipa_sra_deref_prob_threshold) Init(50) IntegerR
 Minimum probability (as a percentage) of dereferencing of a function pointer parameter for it to be considered for replacement with simple values.
 
 -param=ipa-sra-max-replacements=
-Common Joined UInteger Var(param_ipa_sra_max_replacements) Optimization Init(10) IntegerRange(0, 16) Param
+Common Joined UInteger Var(param_ipa_sra_max_replacements) Optimization Init(9) IntegerRange(0, 16) Param
 Maximum pieces that IPA-SRA tracks per formal parameter, as a consequence, also the maximum number of replacements of a formal parameter.
 
 -param=ipa-sra-ptr-growth-factor=
@@ -346,7 +346,7 @@ Common Joined UInteger Var(param_ira_simple_lra_insn_threshold) Init(1110) Param
 Approximate function insn number in 1K units triggering simple local RA.
 
 -param=ira-max-loops-num=
-Common Joined UInteger Var(param_ira_max_loops_num) Init(114) Param Optimization
+Common Joined UInteger Var(param_ira_max_loops_num) Init(112) Param Optimization
 Maximum number of loops for regional RA.
 
 -param=ira-consider-dup-in-all-alts=
@@ -354,7 +354,7 @@ Common Joined UInteger Var(param_ira_consider_dup_in_all_alts) Init(1) IntegerRa
 Control IRA to consider matching constraint (duplicated operand number) heavily in all available alternatives for preferred register class.  If it is set as zero, it means IRA only respects the matching constraint when it's in the only available alternative with an appropriate register class.  Otherwise, it means IRA checks all available alternatives for preferred register class even if it has found some choice with an appropriate register class and respect the found qualified matching constraint.
 
 -param=iv-always-prune-cand-set-bound=
-Common Joined UInteger Var(param_iv_always_prune_cand_set_bound) Init(8) Param Optimization
+Common Joined UInteger Var(param_iv_always_prune_cand_set_bound) Init(9) Param Optimization
 If number of candidates in the set is smaller, we always try to remove unused induction variables during its optimization.
 
 -param=iv-consider-all-candidates-bound=
@@ -402,7 +402,7 @@ Common Joined UInteger Var(param_l2_cache_size) Init(512) Param Optimization
 The size of L2 cache.
 
 -param=large-function-growth=
-Common Joined UInteger Var(param_large_function_growth) Optimization Init(114) Param
+Common Joined UInteger Var(param_large_function_growth) Optimization Init(112) Param
 Maximal growth due to inlining of large function (as a percentage).
 
 -param=large-function-insns=
@@ -410,7 +410,7 @@ Common Joined UInteger Var(param_large_function_insns) Optimization Init(2758) P
 The size of function body to be considered large.
 
 -param=large-stack-frame=
-Common Joined UInteger Var(param_large_stack_frame) Init(274) Optimization Param
+Common Joined UInteger Var(param_large_stack_frame) Init(264) Optimization Param
 The size of stack frame to be considered large.
 
 -param=large-stack-frame-growth=
@@ -434,7 +434,7 @@ Common Joined UInteger Var(param_logical_op_non_short_circuit) Init(-1) IntegerR
 True if a non-short-circuit operation is optimal.
 
 -param=loop-block-tile-size=
-Common Joined UInteger Var(param_loop_block_tile_size) Init(53) Param Optimization
+Common Joined UInteger Var(param_loop_block_tile_size) Init(52) Param Optimization
 Size of tiles for loop blocking.
 
 -param=loop-interchange-max-num-stmts=
@@ -478,19 +478,19 @@ very large functions, a large value can result in significant compilation time
 and memory consumption. The default value is 30.
 
 -param=lto-max-partition=
-Common Joined UInteger Var(param_max_partition_size) Init(733000) Param
+Common Joined UInteger Var(param_max_partition_size) Init(752000) Param
 Maximal size of a partition for LTO (in estimated instructions).
 
 -param=lto-max-streaming-parallelism=
-Common Joined UInteger Var(param_max_lto_streaming_parallelism) Init(27) IntegerRange(1, 65536) Param
+Common Joined UInteger Var(param_max_lto_streaming_parallelism) Init(30) IntegerRange(1, 65536) Param
 Maximal number of LTO partitions streamed in parallel.
 
 -param=lto-min-partition=
-Common Joined UInteger Var(param_min_partition_size) Init(19860) Param
+Common Joined UInteger Var(param_min_partition_size) Init(16000) Param
 Minimal size of a partition for LTO (in estimated instructions).
 
 -param=lto-partitions=
-Common Joined UInteger Var(param_lto_partitions) Init(128) IntegerRange(1, 65536) Param
+Common Joined UInteger Var(param_lto_partitions) Init(224) IntegerRange(1, 65536) Param
 Number of partitions the program should be split to.
 
 Enum
@@ -547,7 +547,7 @@ Common Joined UInteger Var(param_max_unroll_iterations) Init(10) Param Optimizat
 The maximum depth of a loop nest we completely peel.
 
 -param=max-completely-peel-times=
-Common Joined UInteger Var(param_max_completely_peel_times) Init(21) Param Optimization
+Common Joined UInteger Var(param_max_completely_peel_times) Init(20) Param Optimization
 The maximum number of peelings of a single loop that is peeled completely.
 
 -param=max-completely-peeled-insns=
@@ -627,15 +627,15 @@ Common Joined UInteger Var(param_inline_functions_called_once_loop_depth) Init(6
 Maximum loop depth of a call which is considered for inlining functions called once.
 
 -param=max-inline-functions-called-once-insns=
-Common Joined UInteger Var(param_inline_functions_called_once_insns) Init(4255) Optimization Param
+Common Joined UInteger Var(param_inline_functions_called_once_insns) Init(4250) Optimization Param
 Maximum combined size of caller and callee which is inlined if callee is called once.
 
 -param=max-inline-insns-auto=
-Common Joined UInteger Var(param_max_inline_insns_auto) Init(34) Optimization Param
+Common Joined UInteger Var(param_max_inline_insns_auto) Init(31) Optimization Param
 The maximum number of instructions when automatically inlining.
 
 -param=max-inline-insns-recursive=
-Common Joined UInteger Var(param_max_inline_insns_recursive) Optimization Init(478) Param
+Common Joined UInteger Var(param_max_inline_insns_recursive) Optimization Init(475) Param
 The maximum number of instructions inline function can grow to via recursive inlining.
 
 -param=max-inline-insns-recursive-auto=
@@ -667,7 +667,7 @@ Common Joined UInteger Var(param_max_isl_operations) Init(697500) Param Optimiza
 Maximum number of isl operations, 0 means unlimited.
 
 -param=max-iterations-computation-cost=
-Common Joined UInteger Var(param_max_iterations_computation_cost) Init(13) Param Optimization
+Common Joined UInteger Var(param_max_iterations_computation_cost) Init(12) Param Optimization
 Bound on the cost of an expression to compute the number of iterations.
 
 -param=max-iterations-to-track=
@@ -875,7 +875,7 @@ Common Joined UInteger Var(param_min_size_for_stack_sharing) Init(30) Param Opti
 The minimum size of variables taking part in stack slot sharing when not optimizing.
 
 -param=min-spec-prob=
-Common Joined UInteger Var(param_min_spec_prob) Init(42) Param Optimization
+Common Joined UInteger Var(param_min_spec_prob) Init(41) Param Optimization
 The minimum probability of reaching a source block for interblock speculative scheduling.
 
 -param=min-vect-loop-bound=
@@ -939,7 +939,7 @@ EnumValue
 Enum(parloops_schedule_type) String(runtime) Value(PARLOOPS_SCHEDULE_RUNTIME)
 
 -param=partial-inlining-entry-probability=
-Common Joined UInteger Var(param_partial_inlining_entry_probability) Init(73) Optimization IntegerRange(0, 100) Param
+Common Joined UInteger Var(param_partial_inlining_entry_probability) Init(72) Optimization IntegerRange(0, 100) Param
 Maximum probability of the entry BB of split region (as a percentage relative to entry BB of the function) to make partial inlining happen.
 
 -param=phiopt-factor-max-stmts-live=
@@ -996,7 +996,7 @@ EnumValue
 Enum(ranger_debug) String(all) Value(RANGER_DEBUG_ALL)
 
 -param=ranger-logical-depth=
-Common Joined UInteger Var(param_ranger_logical_depth) Init(10) IntegerRange(1, 999) Param Optimization
+Common Joined UInteger Var(param_ranger_logical_depth) Init(9) IntegerRange(1, 999) Param Optimization
 Maximum depth of logical expression evaluation ranger looks through when
 evaluating outgoing edge ranges.
 
@@ -1070,7 +1070,7 @@ Common Joined UInteger Var(param_sink_frequency_threshold) Init(73) IntegerRange
 Target block's relative execution frequency (as a percentage) required to sink a statement.
 
 -param=sms-dfa-history=
-Common Joined UInteger Var(param_sms_dfa_history) Init(5) IntegerRange(0, 16) Param Optimization
+Common Joined UInteger Var(param_sms_dfa_history) Init(0) IntegerRange(0, 16) Param Optimization
 The number of cycles the swing modulo scheduler considers when checking conflicts using DFA.
 
 -param=sms-loop-average-count-threshold=
@@ -1106,11 +1106,11 @@ Common Joined UInteger Var(param_ssp_buffer_size) Init(8) IntegerRange(1, 65536)
 The lower bound for a buffer to be considered for stack smashing protection.
 
 -param=stack-clash-protection-guard-size=
-Common Joined UInteger Var(param_stack_clash_protection_guard_size) Init(14) IntegerRange(12, 30) Param Optimization
+Common Joined UInteger Var(param_stack_clash_protection_guard_size) Init(12) IntegerRange(12, 30) Param Optimization
 Size of the stack guard expressed as a power of two in bytes.
 
 -param=stack-clash-protection-probe-interval=
-Common Joined UInteger Var(param_stack_clash_protection_probe_interval) Init(14) IntegerRange(10, 16) Param Optimization
+Common Joined UInteger Var(param_stack_clash_protection_probe_interval) Init(12) IntegerRange(10, 16) Param Optimization
 Interval in which to probe the stack expressed as a power of two in bytes.
 
 -param=store-merging-allow-unaligned=
@@ -1146,7 +1146,7 @@ Common Joined UInteger Var(param_modref_max_tests) Init(68) Param Optimization
 Maximum number of tests performed by modref query.
 
 -param=modref-max-depth=
-Common Joined UInteger Var(param_modref_max_depth) Init(284) IntegerRange(1, 65536) Param Optimization
+Common Joined UInteger Var(param_modref_max_depth) Init(274) IntegerRange(1, 65536) Param Optimization
 Maximum depth of DFS walk used by modref escape analysis.
 
 -param=modref-max-escape-points=
@@ -1276,7 +1276,7 @@ Common Joined UInteger Var(param_vect_max_peeling_for_alignment) Init(-1) Intege
 Maximum number of loop peels to enhance alignment of data references in a loop.
 
 -param=vect-max-version-for-alias-checks=
-Common Joined UInteger Var(param_vect_max_version_for_alias_checks) Init(12) Param Optimization
+Common Joined UInteger Var(param_vect_max_version_for_alias_checks) Init(16) Param Optimization
 Bound on number of runtime checks inserted by the vectorizer's loop versioning for alias check.
 
 -param=vect-max-version-for-alignment-checks=
@@ -1304,15 +1304,15 @@ Common Joined UInteger Var(param_vrp_block_limit) Init(162000) Optimization Para
 Maximum number of basic blocks before VRP switches to a fast model with less memory requirements.
 
 -param=vrp-cstload-limit=
-Common Joined UInteger Var(param_vrp_cstload_limit) Init(35) IntegerRange(0, 255) Optimization Param
+Common Joined UInteger Var(param_vrp_cstload_limit) Init(38) IntegerRange(0, 255) Optimization Param
 Maximum number of steps when inferring a value range from a load from a constant aggregate.
 
 -param=vrp-sparse-threshold=
-Common Joined UInteger Var(param_vrp_sparse_threshold) Init(3050) Optimization Param
+Common Joined UInteger Var(param_vrp_sparse_threshold) Init(3055) Optimization Param
 Maximum number of basic blocks before VRP uses a sparse bitmap cache.
 
 -param=vrp-switch-limit=
-Common Joined UInteger Var(param_vrp_switch_limit) Init(57) Optimization Param
+Common Joined UInteger Var(param_vrp_switch_limit) Init(61) Optimization Param
 Maximum number of outgoing edges in a switch before VRP does not process it.
 
 -param=vrp-vector-threshold=
